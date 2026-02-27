@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Educational consultancy website project. A professional website to showcase services, attract students/clients, and provide information about the consultancy.",
+  "architectural_notes": [
+    "Static or server-rendered website suitable for educational consultancy branding"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Wide panoramic hero banner with abstract geometric shapes representing education — books, graduation caps, globes — in deep teal and warm gold tones on a rich off-white background (hero-background.dim_1440x800.png)\n- Circular professional consultancy logo mark featuring a stylized open book or compass in deep teal and gold on a white background (logo-icon.dim_256x256.png)\n- Professional headshot placeholder portrait illustration of a smiling person — neutral background, business attire, male presenting (team-member-1.dim_400x400.png)\n- Professional headshot placeholder portrait illustration of a smiling person — neutral background, business attire, female presenting (team-member-2.dim_400x400.png)\n- Professional headshot placeholder portrait illustration of a smiling person — neutral background, business attire, female presenting with glasses (team-member-3.dim_400x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-homepage-with-a-prominent-hero-section-featuring-a-compelling-tagline-a-brief-value-proposition-and-a-clear-call-to-action-button-e-g-book-a-free-consultation-include-a-highlights-section-showcasing-key-stats-or-achievements",
+      "title": "Create a Homepage with a prominent hero section featuring a compelling tagline, a brief value proposition, and a clear call-to-action button (e.g., 'Book a Free Consultation'). Include a highlights section showcasing key stats or achievements.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-programs-page-listing-the-consultancy-s-offerings-e-g-university-admissions-counseling-scholarship-guidance-career-counseling-study-abroad-programs-test-preparation-each-service-should-have-a-title-icon-and-short-description",
+      "title": "Create a Services/Programs page listing the consultancy's offerings (e.g., University Admissions Counseling, Scholarship Guidance, Career Counseling, Study Abroad Programs, Test Preparation). Each service should have a title, icon, and short description.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-page-with-a-mission-statement-a-short-company-story-and-a-team-section-displaying-team-members-with-photo-placeholders-names-and-roles",
+      "title": "Create an About Us page with a mission statement, a short company story, and a team section displaying team members with photo placeholders, names, and roles.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-page-with-a-contact-form-fields-name-email-phone-message-and-a-submit-button-and-display-contact-details-address-email-phone-number-store-submitted-contact-form-entries-in-the-backend",
+      "title": "Create a Contact page with a contact form (fields: Name, Email, Phone, Message, and a Submit button) and display contact details (address, email, phone number). Store submitted contact form entries in the backend.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-persistent-top-navigation-bar-with-links-to-all-pages-home-services-about-us-contact-and-a-site-logo-brand-name-include-a-mobile-responsive-hamburger-menu",
+      "title": "Implement a persistent top navigation bar with links to all pages (Home, Services, About Us, Contact) and a site logo/brand name. Include a mobile-responsive hamburger menu.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-theme-throughout-the-site-using-a-warm-trustworthy-color-palette-e-g-deep-teal-and-warm-gold-accents-on-a-clean-off-white-background-use-professional-serif-headings-paired-with-a-clean-sans-serif-body-font-layout-should-feel-authoritative-and-approachable-suited-to-an-educational-brand",
+      "title": "Apply a cohesive visual theme throughout the site using a warm, trustworthy color palette (e.g., deep teal and warm gold accents on a clean off-white background). Use professional serif headings paired with a clean sans-serif body font. Layout should feel authoritative and approachable, suited to an educational brand.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-use-the-generated-hero-background-image-hero-background-dim-1440x800-png-consultancy-logo-logo-icon-dim-256x256-png-and-team-placeholder-images-in-the-frontend-as-static-assets-from-frontend-public-assets-generated",
+      "title": "Use the generated hero background image (hero-background.dim_1440x800.png), consultancy logo (logo-icon.dim_256x256.png), and team placeholder images in the frontend as static assets from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Homepage with hero section, tagline, and call-to-action",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Services/Programs page listing consultancy offerings",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "About Us page with team and mission info",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Contact page with form and contact details",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Educational Consultancy Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

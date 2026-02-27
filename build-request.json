@@ -1,0 +1,157 @@
+{
+  "kind": "build_request",
+  "title": "Educational Consultancy Website",
+  "projectName": "EduConsult Pro",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a Homepage with a prominent hero section featuring a compelling tagline, a brief value proposition, and a clear call-to-action button (e.g., 'Book a Free Consultation'). Include a highlights section showcasing key stats or achievements.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for educational consultancy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section is visible above the fold with tagline and CTA button",
+        "CTA button navigates to the Contact page",
+        "Page renders correctly on desktop and mobile"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a Services/Programs page listing the consultancy's offerings (e.g., University Admissions Counseling, Scholarship Guidance, Career Counseling, Study Abroad Programs, Test Preparation). Each service should have a title, icon, and short description.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for educational consultancy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 5 service cards are displayed in a responsive grid",
+        "Each card has an icon, title, and description",
+        "Page is accessible from the main navigation"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create an About Us page with a mission statement, a short company story, and a team section displaying team members with photo placeholders, names, and roles.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for educational consultancy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Mission statement is clearly visible",
+        "Team section displays at least 3 team member cards",
+        "Page is accessible from the main navigation"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a Contact page with a contact form (fields: Name, Email, Phone, Message, and a Submit button) and display contact details (address, email, phone number). Store submitted contact form entries in the backend.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for educational consultancy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form validates all required fields before submission",
+        "Successful submission stores the entry in the backend and shows a confirmation message",
+        "Contact details (address, phone, email) are displayed on the page",
+        "Page is accessible from the main navigation"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement a persistent top navigation bar with links to all pages (Home, Services, About Us, Contact) and a site logo/brand name. Include a mobile-responsive hamburger menu.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for educational consultancy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation is visible on all pages",
+        "Active page link is visually highlighted",
+        "Hamburger menu appears and functions correctly on mobile viewports",
+        "Logo/brand name is displayed and links back to the homepage"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Apply a cohesive visual theme throughout the site using a warm, trustworthy color palette (e.g., deep teal and warm gold accents on a clean off-white background). Use professional serif headings paired with a clean sans-serif body font. Layout should feel authoritative and approachable, suited to an educational brand.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for educational consultancy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages consistently use the defined color palette",
+        "Typography hierarchy is clear and readable",
+        "Visual style is consistent across all sections and components"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Use the generated hero background image (hero-background.dim_1440x800.png), consultancy logo (logo-icon.dim_256x256.png), and team placeholder images in the frontend as static assets from frontend/public/assets/generated.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for educational consultancy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays the hero background image",
+        "Logo image appears in the navigation bar",
+        "Team member cards display the placeholder portrait images"
+      ]
+    }
+  ],
+  "constraints": [
+    "All Motoko backend logic must remain in a single actor in backend/main.mo",
+    "Do not modify any files listed under frontend.immutablePaths"
+  ],
+  "nonGoals": [
+    "User authentication or login functionality",
+    "Payment or e-commerce features",
+    "Blog or content management system",
+    "Real-time chat or messaging",
+    "Admin dashboard for managing content"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Wide panoramic hero banner with abstract geometric shapes representing education — books, graduation caps, globes — in deep teal and warm gold tones on a rich off-white background (hero-background.dim_1440x800.png)",
+      "Circular professional consultancy logo mark featuring a stylized open book or compass in deep teal and gold on a white background (logo-icon.dim_256x256.png)",
+      "Professional headshot placeholder portrait illustration of a smiling person — neutral background, business attire, male presenting (team-member-1.dim_400x400.png)",
+      "Professional headshot placeholder portrait illustration of a smiling person — neutral background, business attire, female presenting (team-member-2.dim_400x400.png)",
+      "Professional headshot placeholder portrait illustration of a smiling person — neutral background, business attire, female presenting with glasses (team-member-3.dim_400x400.png)"
+    ],
+    "edits": []
+  }
+}

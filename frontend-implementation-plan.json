@@ -1,0 +1,166 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Educational Consultancy Website - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create Homepage with hero section, value proposition, CTA button, and highlights showcasing key achievements",
+      "acceptanceCriteria": [
+        "Hero section is visible above the fold with tagline and CTA button",
+        "CTA button navigates to the Contact page",
+        "Page renders correctly on desktop and mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create the homepage component featuring a hero section with the generated hero background image from frontend/public/assets/generated/hero-background.dim_1440x800.png, a compelling tagline about educational consultancy excellence, a value proposition highlighting student success, a 'Book a Free Consultation' CTA button linking to /contact, and a highlights section with key stats and achievements. Ensure responsive layout for mobile and desktop."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the HomePage component into the router as the default route ('/') and ensure navigation structure supports all required pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create Services/Programs page listing consultancy offerings with icons, titles, and descriptions",
+      "acceptanceCriteria": [
+        "At least 5 service cards are displayed in a responsive grid",
+        "Each card has an icon, title, and description",
+        "Page is accessible from the main navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ServicesPage.tsx",
+          "operation": "create",
+          "description": "Create the services page displaying at least 5 service offerings in a responsive grid: University Admissions Counseling, Scholarship Guidance, Career Counseling, Study Abroad Programs, and Test Preparation. Each service card includes an appropriate icon, title, and concise description. Use shadcn/ui Card components for consistent styling."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for ServicesPage at '/services' and ensure it is accessible from the navigation menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create About Us page with mission statement, company story, and team member cards",
+      "acceptanceCriteria": [
+        "Mission statement is clearly visible",
+        "Team section displays at least 3 team member cards",
+        "Page is accessible from the main navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "create",
+          "description": "Create the About Us page featuring a mission statement section, a brief company story paragraph, and a team section displaying at least 3 team member cards. Each team member card includes the generated portrait images from frontend/public/assets/generated/team-member-1.dim_400x400.png, team-member-2.dim_400x400.png, and team-member-3.dim_400x400.png, along with names and roles. Use a responsive grid layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for AboutPage at '/about' and ensure it is accessible from the navigation menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Contact page with a validated contact form that stores submissions in the backend and displays contact details",
+      "acceptanceCriteria": [
+        "Contact form validates all required fields before submission",
+        "Successful submission stores the entry in the backend and shows a confirmation message",
+        "Contact details (address, phone, email) are displayed on the page",
+        "Page is accessible from the main navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "create",
+          "description": "Create the Contact page featuring a contact form with fields for Name, Email, Phone, and Message, all required and validated before submission. Include a Submit button that calls the backend submitContactForm method. Display a success confirmation message after successful submission. Also display the consultancy's contact details (address, phone, email) retrieved from the backend getContactDetails method. Handle loading and error states appropriately."
+        },
+        {
+          "path": "frontend/src/hooks/useContactForm.ts",
+          "operation": "create",
+          "description": "Create a custom hook to manage contact form state, validation, and submission logic. The hook should handle form field state, validate inputs, call the backend submitContactForm method, and manage submission status (idle, submitting, success, error)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for ContactPage at '/contact' and ensure it is accessible from the navigation menu and from the homepage CTA button."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement persistent top navigation bar with site branding, page links, and mobile-responsive hamburger menu",
+      "acceptanceCriteria": [
+        "Navigation is visible on all pages",
+        "Active page link is visually highlighted",
+        "Hamburger menu appears and functions correctly on mobile viewports",
+        "Logo/brand name is displayed and links back to the homepage"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create a persistent top navigation component displaying the consultancy logo from frontend/public/assets/generated/logo-icon.dim_256x256.png and the brand name 'EduConsult Pro' linking to the homepage. Include navigation links to Home, Services, About Us, and Contact pages with active link highlighting. Implement a mobile-responsive hamburger menu for small viewports using shadcn/ui Sheet or similar component. Navigation should remain visible across all pages."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Navigation component into the main app layout so it appears persistently above all page content."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Apply cohesive visual theme with deep teal and warm gold color palette, professional typography hierarchy, and authoritative yet approachable styling",
+      "acceptanceCriteria": [
+        "All pages consistently use the defined color palette",
+        "Typography hierarchy is clear and readable",
+        "Visual style is consistent across all sections and components"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Apply the cohesive visual theme using deep teal and warm gold accents on a clean off-white background throughout the site. Define custom CSS variables for primary (deep teal), accent (warm gold), and background colors. Ensure typography uses professional serif headings and clean sans-serif body text for an authoritative yet approachable educational brand aesthetic."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind configuration to include the custom color palette (deep teal as primary, warm gold as accent, off-white as background) and font families (serif for headings, sans-serif for body). Configure theme to support the educational consultancy brand visual identity."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Integrate generated images as static frontend assets in the appropriate UI components",
+      "acceptanceCriteria": [
+        "Hero section displays the hero background image",
+        "Logo image appears in the navigation bar",
+        "Team member cards display the placeholder portrait images"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Ensure the hero section references and displays the hero background image from frontend/public/assets/generated/hero-background.dim_1440x800.png as a background or prominent visual element."
+        },
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "modify",
+          "description": "Ensure the navigation bar displays the consultancy logo from frontend/public/assets/generated/logo-icon.dim_256x256.png alongside the brand name."
+        },
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "modify",
+          "description": "Ensure the team member cards display the generated portrait images: frontend/public/assets/generated/team-member-1.dim_400x400.png, team-member-2.dim_400x400.png, and team-member-3.dim_400x400.png for each respective team member."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Motoko actor defining a contact form backend with methods to submit, retrieve, and list contact form entries, plus a static contact details record.",
+  "feature_evidence.json": "Feature evidence report mapping each product feature (homepage, services, about, contact, navigation) to the source files and test IDs that implement them.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries of each frontend source file, serving as a quick reference for the project's frontend structure.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH CSS custom properties for the light and dark color themes used across the app.",
+  "frontend/index.html": "Minimal HTML entry point that mounts the React app into a root div and loads the main TypeScript module.",
+  "frontend/src/App.tsx": "Main React app entry that configures TanStack Router with a root layout (Navigation + Footer) and four page routes: Home, Services, About, and Contact.",
+  "frontend/src/components/Footer.tsx": "Site footer component rendering brand info, quick navigation links, contact details, copyright, and a caffeine.ai attribution link.",
+  "frontend/src/components/Navigation.tsx": "Sticky top navigation bar with logo, desktop nav links with active-state highlighting, a 'Book Consultation' CTA button, and a mobile Sheet-based hamburger menu.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an authenticated or anonymous ICP backend actor via TanStack Query, invalidating dependent queries whenever the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and hook for Internet Identity authentication, managing login/logout state and persisting identity via AuthClient.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching contact details, submitting contact forms, and retrieving all contact form submissions via the backend actor.",
+  "frontend/src/index.css": "Global stylesheet importing Google Fonts and Tailwind CSS, defining CSS custom properties for the design system's color tokens in light and dark modes.",
+  "frontend/src/main.tsx": "Application entry point that renders the React app wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/src/pages/AboutPage.tsx": "Static About page displaying the company mission, team members, core values, and historical milestones for EduConsult Pro.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with a validated form that submits inquiries to the backend via a mutation hook, and displays fetched contact details alongside the form.",
+  "frontend/src/pages/HomePage.tsx": "Home page featuring a hero section, stats, service highlights, and testimonials for the EduConsult Pro educational consultancy.",
+  "frontend/src/pages/ServicesPage.tsx": "Defines and renders the Services page, displaying eight consultancy service cards (e.g., University Admissions, Scholarship Guidance, Test Preparation) each with an icon, description, and feature list, plus a header section and a CTA link to the contact page.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom fonts (Playfair Display, Inter), OKLCH-based color tokens, border radii, box shadows, keyframe animations, and plugins for typography, container queries, and animate.",
+  "project_state.json": "Tracks the overall project state (version 3) for an educational consultancy website, recording implemented features, required images, architectural notes, and metadata about completed pages (Home, Services, About Us, Contact, Navigation)."
+}

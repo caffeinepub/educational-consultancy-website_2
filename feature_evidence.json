@@ -1,0 +1,139 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-homepage-with-a-prominent-hero-section-featuring-a-compelling-tagline-a-brief-value-proposition-and-a-clear-call-to-action-button-e-g-book-a-free-consultation-include-a-highlights-section-showcasing-key-stats-or-achievements",
+      "featureTitle": "Create a Homepage with a prominent hero section featuring a compelling tagline, a brief value proposition, and a clear call-to-action button (e.g., 'Book a Free Consultation'). Include a highlights section showcasing key stats or achievements.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-services-programs-page-listing-the-consultancy-s-offerings-e-g-university-admissions-counseling-scholarship-guidance-career-counseling-study-abroad-programs-test-preparation-each-service-should-have-a-title-icon-and-short-description",
+      "featureTitle": "Create a Services/Programs page listing the consultancy's offerings (e.g., University Admissions Counseling, Scholarship Guidance, Career Counseling, Study Abroad Programs, Test Preparation). Each service should have a title, icon, and short description.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/ServicesPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-about-us-page-with-a-mission-statement-a-short-company-story-and-a-team-section-displaying-team-members-with-photo-placeholders-names-and-roles",
+      "featureTitle": "Create an About Us page with a mission statement, a short company story, and a team section displaying team members with photo placeholders, names, and roles.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AboutPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-contact-page-with-a-contact-form-fields-name-email-phone-message-and-a-submit-button-and-display-contact-details-address-email-phone-number-store-submitted-contact-form-entries-in-the-backend",
+      "featureTitle": "Create a Contact page with a contact form (fields: Name, Email, Phone, Message, and a Submit button) and display contact details (address, email, phone number). Store submitted contact form entries in the backend.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/ContactPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-persistent-top-navigation-bar-with-links-to-all-pages-home-services-about-us-contact-and-a-site-logo-brand-name-include-a-mobile-responsive-hamburger-menu",
+      "featureTitle": "Implement a persistent top navigation bar with links to all pages (Home, Services, About Us, Contact) and a site logo/brand name. Include a mobile-responsive hamburger menu.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navigation.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-visual-theme-throughout-the-site-using-a-warm-trustworthy-color-palette-e-g-deep-teal-and-warm-gold-accents-on-a-clean-off-white-background-use-professional-serif-headings-paired-with-a-clean-sans-serif-body-font-layout-should-feel-authoritative-and-approachable-suited-to-an-educational-brand",
+      "featureTitle": "Apply a cohesive visual theme throughout the site using a warm, trustworthy color palette (e.g., deep teal and warm gold accents on a clean off-white background). Use professional serif headings paired with a clean sans-serif body font. Layout should feel authoritative and approachable, suited to an educational brand.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-use-the-generated-hero-background-image-hero-background-dim-1440x800-png-consultancy-logo-logo-icon-dim-256x256-png-and-team-placeholder-images-in-the-frontend-as-static-assets-from-frontend-public-assets-generated",
+      "featureTitle": "Use the generated hero background image (hero-background.dim_1440x800.png), consultancy logo (logo-icon.dim_256x256.png), and team placeholder images in the frontend as static assets from frontend/public/assets/generated.",
+      "files": [
+        "frontend/src/components/Navigation.tsx",
+        "frontend/src/pages/AboutPage.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
